@@ -1,0 +1,88 @@
+.hero-section{
+    background-color:#37517e ;
+}
+.navbar a{
+    color: white !important;
+}
+.dropdown-menu a{
+    color: black !important;
+}
+.animate-image{
+    animation: animate 2s infinite;
+}
+@keyframes animate {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+.text-blue{
+    color: #37517e !important;
+}
+.gray-line{
+    width: 15%;
+    height: 2px;
+    background-color: #e0e0e0;
+    margin: auto;
+}
+.blue-line{
+    width: 50px;
+    height: 2px;
+    background-color: #37517e;
+    margin: auto;
+}
+.progress{
+    height: 10px;
+    border-radius: 5px;
+    margin: 10px 0;
+}
+.d-flex{
+    display: flex;
+}
+blue-p{
+    background-color: #37517e !important; ;
+}
+.work-card{
+  
+    overflow: hidden;
+   
+}
+.work-card:hover img{
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+
+}
+.content{
+    z-index: 111;
+}
+.work-card:hover .content{
+    transform: translateY(-20px);
+    transition: transform 0.3s ease;
+}
+.img-wrap{
+    position: relative;
+}
+.img-wrap img{
+    width: 100%;
+    height: 400px;
+    display: block;
+}
+.img-text{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+}
+.img-text h3{
+    padding: 10px;
+    border-radius: 5px;
+    margin: left;
+}
+.btn-ghost{
+     color:white;
+   }
